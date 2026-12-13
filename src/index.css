@@ -1,0 +1,1346 @@
+/* =========================
+   E-VOTE INDIA - MAIN STYLES
+========================= */
+
+:root {
+    --primary: #123f70;
+    --secondary: #1769aa;
+    --light-blue: #eaf3fc;
+    --orange: #f5a623;
+    --dark: #172b45;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fc;
+    color: #25344a;
+    overflow-x: hidden;
+}
+
+img,
+video,
+canvas,
+svg {
+    max-width: 100%;
+}
+
+input,
+select,
+textarea,
+button {
+    max-width: 100%;
+}
+
+.container,
+.row,
+.card,
+.custom-card,
+.candidate-card,
+.stat-card,
+.result-box {
+    min-width: 0;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: var(--primary);
+    min-height: 90px;
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    color: white !important;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.navbar-brand span {
+    color: var(--orange);
+}
+
+.nav-link {
+    color: white !important;
+    margin-left: 15px;
+    font-weight: 500;
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--orange) !important;
+}
+
+.navbar-toggler {
+    border-color: rgba(255, 255, 255, .5);
+}
+
+.navbar-toggler:focus {
+    box-shadow: 0 0 0 .2rem rgba(255, 255, 255, .2);
+}
+
+.voter-chip {
+    background: rgba(255, 255, 255, .12);
+    color: white;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 14px;
+}
+
+/* BUTTONS */
+.btn-main,
+.btn-orange {
+    border: none;
+    padding: 11px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    display: inline-block;
+    transition: .3s;
+}
+
+.btn-main {
+    background-color: var(--secondary);
+    color: white;
+}
+
+.btn-main:hover {
+    background-color: var(--primary);
+    color: white;
+}
+
+.btn-orange {
+    background-color: var(--orange);
+    color: #172b45;
+}
+
+.btn-orange:hover {
+    background-color: #e39313;
+    color: #172b45;
+}
+
+.btn-hero-outline {
+    padding: 10px 25px;
+    border-radius: 6px;
+}
+
+/* HOME HERO AND GENERAL SECTIONS */
+.hero {
+    background: linear-gradient(120deg, #123f70, #1769aa);
+    color: white;
+    padding: 90px 0;
+}
+
+.hero h1 {
+    font-size: 45px;
+    font-weight: bold;
+    line-height: 1.3;
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #e4effa;
+}
+
+.hero-icon {
+    font-size: 180px;
+    color: white;
+    line-height: 1;
+}
+
+.section-padding {
+    padding: 65px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-title h2 {
+    color: var(--primary);
+    font-weight: bold;
+}
+
+.section-title p {
+    color: #718096;
+}
+
+/* CARDS AND ICONS */
+.custom-card,
+.candidate-card,
+.stat-card {
+    height: 100%;
+}
+
+.custom-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e4eaf2;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, .05);
+    transition: .3s;
+}
+
+.custom-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, .09);
+}
+
+.custom-card.no-lift:hover {
+    transform: none;
+}
+
+.card-icon {
+    font-size: 35px;
+    color: var(--secondary);
+    margin-bottom: 15px;
+}
+
+/* PAGE HEADER */
+.page-header {
+    background-color: var(--light-blue);
+    padding: 45px 0;
+    text-align: center;
+}
+
+.page-header h1,
+.page-heading {
+    color: var(--primary);
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+.page-subtitle {
+    overflow-wrap: anywhere;
+}
+
+/* LOGIN, SIGNUP AND FORMS */
+.login-section {
+    min-height: 75vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 15px;
+}
+
+.login-box {
+    background: white;
+    width: 100%;
+    min-width: 0;
+    max-width: 450px;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, .08);
+}
+
+.login-box h2 {
+    text-align: center;
+    color: var(--primary);
+    margin-bottom: 25px;
+}
+
+.login-icon {
+    font-size: 55px;
+    color: var(--secondary);
+}
+
+.login-box .input-group {
+    flex-wrap: nowrap;
+}
+
+.login-box .input-group .form-control {
+    min-width: 0;
+}
+
+.form-label {
+    font-weight: 600;
+}
+
+.form-control {
+    padding: 12px;
+    border-radius: 6px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--secondary);
+    box-shadow: 0 0 0 .2rem rgba(23, 105, 170, .15);
+}
+
+/* CANDIDATES */
+.candidate-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid #e4eaf2;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, .05);
+    display: flex;
+    flex-direction: column;
+    overflow-wrap: anywhere;
+}
+
+.candidate-card img {
+    width: 125px;
+    height: 125px;
+    object-fit: cover;
+    object-position: top center;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    border: 4px solid var(--light-blue);
+    flex-shrink: 0;
+}
+
+.candidate-card h4 {
+    color: var(--primary);
+    font-size: 20px;
+}
+
+.candidate-card .btn-main {
+    align-self: stretch;
+    text-align: center;
+    margin-top: auto;
+}
+
+.party-name {
+    color: #718096;
+    margin-bottom: 15px;
+}
+
+.home-seat {
+    color: #b45309;
+    font-weight: 600;
+    font-size: .9rem;
+}
+
+/* STATISTICS */
+.stat-card {
+    width: 100%;
+    min-width: 0;
+    text-align: center;
+    overflow-wrap: anywhere;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    border-left: 5px solid var(--secondary);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, .05);
+}
+
+.stat-card h2 {
+    color: var(--primary);
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+/* RESULTS */
+.result-box {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, .05);
+}
+
+.progress {
+    height: 13px;
+    margin-top: 10px;
+}
+
+.result-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    min-width: 0;
+}
+
+.result-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.result-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.result-candidate-info {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.result-candidate-name {
+    line-height: 1.6;
+}
+
+.result-vote-count {
+    flex-shrink: 0;
+    text-align: right;
+    white-space: nowrap;
+}
+
+.result-actions {
+    width: 100%;
+}
+
+.result-success {
+    overflow-wrap: anywhere;
+}
+
+/* NOTICE AND FOOTER */
+.demo-notice {
+    background: #fff4d9;
+    color: #76530b;
+    padding: 12px 18px;
+    border-radius: 7px;
+    margin: 20px 0;
+}
+
+footer {
+    background-color: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 5px;
+    color: #d6e0ec;
+}
+
+.site-footer {
+    width: 100%;
+    text-align: center;
+    padding: 25px 15px;
+    overflow-wrap: anywhere;
+}
+
+.site-footer p {
+    margin-bottom: 8px;
+}
+
+/* APP LAYOUT */
+.app-shell {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.app-shell footer {
+    margin-top: auto;
+}
+
+main+footer {
+    margin-top: 40px;
+}
+
+/* VOTING OPTIONS */
+.vote-option {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: 100%;
+    min-width: 0;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    transition: border-color .2s, background-color .2s;
+}
+
+.vote-option:hover,
+.vote-option.selected {
+    border-color: var(--secondary);
+}
+
+.vote-option.selected {
+    background-color: var(--light-blue);
+}
+
+.vote-radio {
+    flex-shrink: 0;
+}
+
+.vote-candidate-details {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.vote-party-badge {
+    flex-shrink: 0;
+}
+
+.vote-avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: top center;
+}
+
+.voted-icon {
+    font-size: 64px;
+}
+
+.vote-card {
+    width: 100%;
+    min-width: 0;
+}
+
+.vote-heading {
+    overflow-wrap: anywhere;
+}
+
+/* CONFIRMATION POPUP */
+.confirm-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(23, 43, 69, .6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 1050;
+}
+
+.confirm-box {
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    max-width: 420px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, .2);
+}
+
+.confirm-box h4 {
+    color: var(--primary);
+}
+
+.confirm-avatar {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: top center;
+    border: 4px solid var(--light-blue);
+    margin-bottom: 12px;
+}
+
+.confirm-actions {
+    flex-wrap: wrap;
+}
+
+.confirm-actions button {
+    min-width: 120px;
+}
+
+/* BADGES AND SELECT */
+.leading-badge {
+    background-color: var(--orange);
+    color: var(--dark);
+    font-size: 12px;
+    vertical-align: middle;
+}
+
+.party-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    max-width: 100%;
+    min-width: 0;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: .8rem;
+    font-weight: 700;
+    letter-spacing: .3px;
+    vertical-align: middle;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.constituency-select {
+    width: 100%;
+    min-width: 0;
+}
+
+.constituency-select .form-select {
+    width: 100%;
+    min-width: 0;
+    padding: 10px 14px;
+    border-radius: 10px;
+}
+
+/* GENERAL RESPONSIVE SAFETY AND ACCESSIBILITY */
+.table-responsive {
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid var(--orange);
+    outline-offset: 3px;
+}
+
+/* SMALL MOBILE: BELOW 320px */
+@media (max-width: 319.98px) {
+    body {
+        font-size: 13px;
+    }
+
+    .container {
+        width: 100%;
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .navbar {
+        min-height: 75px;
+        padding: 10px 0;
+    }
+
+    .navbar-brand {
+        font-size: 17px;
+    }
+
+    .navbar-toggler {
+        padding: 4px 7px;
+    }
+
+    .navbar-collapse {
+        padding-top: 10px;
+    }
+
+    .navbar-nav {
+        padding-top: 8px;
+    }
+
+    .nav-link {
+        margin-left: 0;
+        padding: 8px 0;
+    }
+
+    .hero {
+        padding: 35px 10px;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 25px;
+        line-height: 1.3;
+    }
+
+    .hero p {
+        font-size: 13px;
+    }
+
+    .hero-icon {
+        font-size: 65px;
+        margin-top: 20px;
+    }
+
+    .section-padding {
+        padding: 25px 10px;
+    }
+
+    .section-title h2 {
+        font-size: 21px;
+    }
+
+    .page-header {
+        padding: 25px 10px;
+    }
+
+    .page-header h1,
+    .page-heading {
+        font-size: 23px;
+    }
+
+    .page-subtitle {
+        font-size: 12px;
+    }
+
+    .custom-card,
+    .candidate-card,
+    .stat-card,
+    .result-box {
+        padding: 12px;
+    }
+
+    .login-section {
+        padding: 25px 10px;
+    }
+
+    .login-box {
+        padding: 15px 10px;
+    }
+
+    .login-icon {
+        font-size: 38px;
+    }
+
+    .form-control,
+    .form-select {
+        font-size: 13px;
+        padding: 9px;
+    }
+
+    .btn-main,
+    .btn-orange {
+        width: 100%;
+        font-size: 13px;
+        padding: 9px;
+    }
+
+    .candidate-card img {
+        width: 90px;
+        height: 90px;
+    }
+
+    .candidate-card h4 {
+        font-size: 16px;
+    }
+
+    .stat-card {
+        padding: 15px 10px;
+    }
+
+    .stat-card h2 {
+        font-size: 22px;
+    }
+
+    .stat-card p {
+        font-size: 12px;
+    }
+
+    .stat-card .card-icon {
+        font-size: 25px;
+    }
+
+    .vote-card {
+        padding: 12px;
+    }
+
+    .vote-heading {
+        font-size: 19px;
+    }
+
+    .vote-option {
+        gap: 7px;
+        padding: 10px 7px;
+        flex-wrap: wrap;
+    }
+
+    .vote-avatar {
+        width: 34px;
+        height: 34px;
+    }
+
+    .vote-candidate-details {
+        font-size: 12px;
+    }
+
+    .vote-candidate-details small {
+        font-size: 10px;
+    }
+
+    .vote-party-badge {
+        width: 100%;
+        padding-left: 42px;
+    }
+
+    .voted-icon {
+        font-size: 42px;
+    }
+
+    .confirm-backdrop {
+        padding: 12px;
+    }
+
+    .confirm-box {
+        padding: 16px 10px;
+    }
+
+    .confirm-box h4 {
+        font-size: 19px;
+    }
+
+    .confirm-avatar {
+        width: 65px;
+        height: 65px;
+    }
+
+    .confirm-actions {
+        flex-direction: column;
+    }
+
+    .confirm-actions button {
+        width: 100%;
+    }
+
+    .result-box {
+        padding: 12px 8px;
+    }
+
+    .result-item {
+        align-items: flex-start;
+        gap: 9px;
+        padding: 12px 8px;
+    }
+
+    .result-item .vote-avatar {
+        width: 35px;
+        height: 35px;
+    }
+
+    .result-top {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .result-vote-count {
+        text-align: left;
+        white-space: normal;
+        font-size: 12px;
+    }
+
+    .result-candidate-name {
+        font-size: 14px;
+    }
+
+    .result-actions {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .result-actions a,
+    .result-actions button {
+        width: 100%;
+        text-align: center;
+        font-size: 12px;
+    }
+
+    .leading-badge,
+    .party-badge {
+        font-size: 10px;
+    }
+
+    .party-badge {
+        padding: 4px 7px;
+        gap: 3px;
+    }
+
+    footer,
+    .site-footer {
+        padding: 18px 8px;
+    }
+
+    .site-footer h4 {
+        font-size: 18px;
+    }
+
+    footer p,
+    .site-footer p {
+        font-size: 11px;
+    }
+}
+
+/* MOBILE: 320px TO 767px */
+@media (min-width: 320px) and (max-width: 767.98px) {
+    .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .navbar {
+        min-height: 75px;
+        padding: 12px 0;
+    }
+
+    .navbar-brand {
+        font-size: 22px;
+    }
+
+    .navbar-collapse {
+        padding-top: 12px;
+    }
+
+    .navbar-nav {
+        padding-top: 8px;
+        align-items: stretch !important;
+    }
+
+    .nav-link {
+        margin-left: 0;
+        padding: 9px 5px;
+    }
+
+    .hero {
+        padding: 50px 15px;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: clamp(27px, 7vw, 36px);
+        line-height: 1.25;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .hero-icon {
+        font-size: 90px;
+        margin-top: 20px;
+    }
+
+    .section-padding {
+        padding: 35px 15px;
+    }
+
+    .page-header {
+        padding: 35px 15px;
+    }
+
+    .page-header h1,
+    .page-heading {
+        font-size: 27px;
+    }
+
+    .page-subtitle {
+        font-size: 14px;
+    }
+
+    .custom-card {
+        padding: 20px;
+    }
+
+    .login-section {
+        padding: 30px 15px;
+    }
+
+    .login-box {
+        max-width: 450px;
+        padding: 25px 20px;
+    }
+
+    .candidate-card {
+        padding: 18px;
+    }
+
+    .candidate-card img {
+        width: 110px;
+        height: 110px;
+    }
+
+    .stat-card {
+        padding: 20px 12px;
+        margin-bottom: 15px;
+    }
+
+    .stat-card h2 {
+        font-size: 25px;
+    }
+
+    .stat-card p {
+        font-size: 13px;
+    }
+
+    .vote-card {
+        padding: 18px;
+    }
+
+    .vote-heading {
+        font-size: 22px;
+    }
+
+    .vote-option {
+        gap: 10px;
+        flex-wrap: wrap;
+        padding: 12px;
+    }
+
+    .vote-avatar {
+        width: 40px;
+        height: 40px;
+    }
+
+    .vote-candidate-details {
+        font-size: 14px;
+    }
+
+    .vote-party-badge {
+        margin-left: 30px;
+    }
+
+    .confirm-box {
+        max-width: 100%;
+        padding: 22px 16px;
+    }
+
+    .confirm-actions {
+        flex-wrap: wrap;
+    }
+
+    .result-box,
+    .result-item {
+        padding: 16px;
+    }
+
+    .result-item {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .result-item .vote-avatar {
+        width: 42px;
+        height: 42px;
+    }
+
+    .result-top {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .result-vote-count {
+        text-align: left;
+    }
+
+    .result-actions {
+        display: flex;
+        align-items: stretch;
+    }
+
+    footer,
+    .site-footer {
+        padding: 22px 12px;
+    }
+
+    .site-footer p {
+        font-size: 13px;
+    }
+}
+
+/* TABLET: 768px TO 1023px */
+@media (min-width: 768px) and (max-width: 1023.98px) {
+    .container {
+        max-width: 95%;
+    }
+
+    .navbar {
+        min-height: 82px;
+    }
+
+    .navbar-collapse {
+        padding-top: 12px;
+    }
+
+    .navbar-nav {
+        padding-top: 8px;
+        align-items: flex-start !important;
+    }
+
+    .nav-link {
+        margin-left: 0;
+        padding: 10px 5px;
+    }
+
+    .hero {
+        padding: 65px 25px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+    .hero-icon {
+        font-size: 120px;
+    }
+
+    .section-padding {
+        padding: 50px 25px;
+    }
+
+    .page-header {
+        padding: 45px 25px;
+    }
+
+    .page-header h1,
+    .page-heading {
+        font-size: 34px;
+    }
+
+    .login-box {
+        max-width: 550px;
+        padding: 30px;
+    }
+
+    .candidate-card,
+    .stat-card {
+        height: 100%;
+    }
+
+    .stat-card {
+        padding: 22px 15px;
+    }
+
+    .vote-card {
+        padding: 25px;
+    }
+
+    .vote-option {
+        padding: 15px;
+    }
+
+    .result-box,
+    .result-item {
+        padding: 20px;
+    }
+
+    .result-top {
+        gap: 12px;
+    }
+
+    .result-candidate-name {
+        font-size: 18px;
+    }
+
+    .party-badge {
+        font-size: 12px;
+        padding: 5px 10px;
+    }
+
+    footer,
+    .site-footer {
+        padding: 30px 20px;
+    }
+
+    .page-heading {
+        font-size: 32px;
+    }
+}
+
+/* DESKTOP / LAPTOP: 1024px TO 1439px */
+@media (min-width: 1024px) and (max-width: 1439.98px) {
+    .container {
+        max-width: 1140px;
+    }
+
+    .hero {
+        padding: 85px 40px;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .hero-icon {
+        font-size: 150px;
+    }
+
+    .section-padding {
+        padding: 65px 30px;
+    }
+
+    .page-header {
+        padding: 55px 30px;
+    }
+
+    .page-header h1,
+    .page-heading {
+        font-size: 36px;
+    }
+
+    .login-box {
+        max-width: 500px;
+        margin: 35px auto;
+    }
+
+    .candidate-card,
+    .stat-card,
+    .result-box {
+        height: 100%;
+    }
+
+    .stat-card {
+        padding: 25px 18px;
+    }
+
+    .vote-card {
+        padding: 30px;
+    }
+
+    .vote-option {
+        padding: 18px;
+    }
+
+    .result-item {
+        padding: 25px;
+    }
+
+    .party-badge {
+        font-size: 13px;
+        padding: 6px 11px;
+    }
+
+    .page-heading {
+        font-size: 36px;
+    }
+}
+
+/* WIDE / LARGE SCREENS: 1440px AND ABOVE */
+@media (min-width: 1440px) {
+    body {
+        font-size: 16px;
+    }
+
+    .container {
+        max-width: 1320px;
+    }
+
+    .navbar {
+        min-height: 90px;
+        padding: 15px 0;
+    }
+
+    .navbar-brand {
+        font-size: 35px;
+    }
+
+    .navbar-nav .nav-link {
+        font-size: 16px;
+        margin: 0 8px;
+    }
+
+    .hero {
+        padding: 110px 50px;
+    }
+
+    .hero h1 {
+        font-size: 55px;
+        max-width: 1000px;
+        margin: 0 auto;
+    }
+
+    .hero p {
+        font-size: 19px;
+        max-width: 850px;
+        margin: 0 auto;
+    }
+
+    .hero-icon {
+        font-size: 180px;
+    }
+
+    .section-padding {
+        padding: 85px 40px;
+    }
+
+    .page-header {
+        padding: 70px 40px;
+    }
+
+    .page-header h1,
+    .page-heading {
+        font-size: 45px;
+    }
+
+    .login-box {
+        max-width: 550px;
+        padding: 40px;
+        margin: 45px auto;
+    }
+
+    .custom-card,
+    .candidate-card,
+    .stat-card,
+    .result-box {
+        height: 100%;
+    }
+
+    .candidate-card {
+        padding: 25px;
+    }
+
+    .stat-card {
+        padding: 30px 20px;
+    }
+
+    .vote-card {
+        padding: 40px;
+    }
+
+    .vote-option {
+        padding: 22px;
+    }
+
+    .result-box,
+    .result-item {
+        padding: 28px;
+    }
+
+    .result-item {
+        gap: 20px;
+    }
+
+    .result-item .vote-avatar {
+        width: 55px;
+        height: 55px;
+    }
+
+    .result-candidate-name {
+        font-size: 20px;
+    }
+
+    .party-badge {
+        font-size: 14px;
+        padding: 7px 12px;
+    }
+
+    footer,
+    .site-footer {
+        padding: 35px 30px;
+    }
+}
+
+/* SHARED MOBILE SAFETY */
+@media (max-width: 767.98px) {
+    .row {
+        --bs-gutter-x: 1rem;
+    }
+
+    .confirm-backdrop {
+        padding: 12px;
+    }
+
+    .voter-chip {
+        max-width: 100%;
+        overflow-wrap: anywhere;
+    }
+}
